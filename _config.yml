@@ -1,7 +1,8 @@
 # Basic Information 
-title: Mihir Pradeep Deshmukh
-position: MS Student
-affiliation: WPI
+title: Mihir Deshmukh
+position: Software Engineer - Manipulation
+affiliation: Persona AI Inc.
+affiliation_link: https://www.persona.ai/
 email: mpdeshmukh@wpi.edu
 
 # Search Engine Optimization (SEO)
@@ -13,17 +14,17 @@ canonical: https://mihir-deshmukh.github.io/
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
 # google_scholar: https://scholar.google.com/
-cv_link: assets/files/MihirPradeep_Deshmukh_resume.pdf
+# cv_link: assets/files/MihirPradeep_Deshmukh_resume.pdf
 github_link: https://github.com/Mihir-Deshmukh
 linkedin: https://www.linkedin.com/in/mihir-deshmukh-v15/
-email: mpdeshmukh@wpi.edu
+x_link: https://x.com/mihir0015
 
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/mihir-deshmukh.png
-favicon: ./assets/img/mihir-deshmukh.png
-favicon_dark: ./assets/img/mihir-deshmukh.png
+avatar: /assets/img/mihir-deshmukh.png
+favicon: /assets/img/mihir-deshmukh.png
+favicon_dark: /assets/img/mihir-deshmukh.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
@@ -31,7 +32,7 @@ enable_footnote: false
 
 # Auto Dark Mode
 # You may use the option to disable the automatic dark theme
-auto_dark_mode: false
+auto_dark_mode: true
 
 # Font
 # You can use this option to choose between Serif or Sans Serif fonts.
@@ -39,11 +40,10 @@ font: "Serif" # or "Sans Serif"
 
 # Google Analytics ID
 # Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
+# google_analytics: UA-111540567-4
 
-# Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
-remote_theme: yaoyao-liu/minimal-light
+# Local theme files are in _layouts/, _sass/, and assets/ (no remote_theme needed)
+# remote_theme: yaoyao-liu/minimal-light
 
 # The following files will be removed from the generated website.
 exclude:

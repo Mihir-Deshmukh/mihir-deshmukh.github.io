@@ -1,0 +1,33 @@
+---
+layout: homepage
+---
+
+<section class="content-section project-detail">
+  <a class="back-link" href="{{ '/projects/' | relative_url }}">&larr; Back to Projects</a>
+
+  <div class="panel">
+    <h2 class="detail-title">{{ page.title }}</h2>
+
+    <div class="text-links detail-links">
+      {% if page.code %}
+      <a href="{{ page.code }}" target="_blank" rel="noopener">GitHub</a>
+      {% endif %}
+      {% if page.report %}
+      <a href="{{ page.report }}" target="_blank" rel="noopener">Report (PDF)</a>
+      {% endif %}
+      {% if page.paper %}
+      <a href="{{ page.paper }}" target="_blank" rel="noopener">Paper (PDF)</a>
+      {% endif %}
+    </div>
+
+    {% if page.hero_image %}
+    <div class="detail-hero">
+      <img src="{% if page.hero_image contains '://' %}{{ page.hero_image }}{% else %}{{ page.hero_image | relative_url }}{% endif %}" alt="{{ page.title }}" loading="lazy">
+    </div>
+    {% endif %}
+
+    <div class="detail-content">
+      {{ content }}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,8 @@
+# Add your trip photos into assets/img/trips/ and uncomment entries below.
+# Example:
+# photos:
+#   - image: /assets/img/trips/acadia.jpg
+#     title: "Acadia National Park"
+#     location: "Maine, USA"
+#     date: "Oct 2024"
+photos: []

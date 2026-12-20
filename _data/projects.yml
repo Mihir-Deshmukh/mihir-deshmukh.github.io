@@ -1,0 +1,92 @@
+featured:
+  - title: "Dexterous Picking Manipulation."
+    details: /projects/dexterous-picking/
+    image: /assets/img/DexterousPicking.png
+    paper: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10769789
+    summary: "Working on identifying grasp candidates for diverse object interactions like sliding and pushing in vertical and horizontal orientations."
+    bullets:
+      - "Directed Research, Advisor - Dr. Berk Calli"
+      - "Working on identifying grasp candidates for diverse object interactions like sliding and pushing in vertical and horizontal orientations."
+      - "Generated simulation data and subsequently concentrated on developing and training models using this data, focusing on transitioning them into real-world applications."
+
+  - title: "Deep Learning based Robotic Grasping of unknown objects."
+    details: /projects/robotic-grasping/
+    image: /assets/img/Grasping.png
+    code: https://github.com/Mihir-Deshmukh/Robotic-Grasping
+    paper: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10040180
+    bullets:
+      - "Developed a pipeline to optimally Grasp objects of variable shape, size, and orientation using vision capabilities."
+      - "Applied VGG16 and ResNet50 architectures through Transfer Learning in PyTorch. Adapted this to a custom 3D-printed 5-DoF robotic arm with MoveIt and the KinectV2 depth camera."
+
+  - title: "Deep and Classical Visual-Inertial Odometry (VIO)"
+    details: /projects/vio/
+    placeholder: "VIO"
+    code: https://github.com/AshwinDisa/Visual_Inertial_Odometry
+    report: https://github.com/AshwinDisa/Visual_Inertial_Odometry/blob/main/Report.pdf
+    summary: "Implemented stereo MSCKF VIO (0.0860 m RMSE ATE on EuRoC MH_01_easy) and deep VIO using simulated quadcopter data with geodesic orientation loss."
+    bullets:
+      - "Implemented tightly coupled stereo Visual-Inertial Odometry using MSCKF (0.0860 m RMSE ATE on EuRoC MH_01_easy)."
+      - "Explored Deep VIO and Bi-LSTM inertial odometry on simulated quadcopter trajectories with L1 translation and geodesic quaternion losses."
+
+  - title: "Structure from motion(SfM) & NeRF"
+    details: /projects/sfm-nerf/
+    image: /assets/img/projects/sfm_ba.png
+    code: https://github.com/Mihir-Deshmukh/SfM_NeRF
+    report: https://github.com/Mihir-Deshmukh/SfM_NeRF/blob/main/Report.pdf
+    bullets:
+      - "Applied the chirality condition to ensure the geometric validity of triangulated points for accurate 3D reconstruction."
+      - "Enhanced scene depth and detail by integrating additional views through Perspective-n-Points (PnP), followed by Bundle Adjustment for optimal alignment and precision of 3D points."
+      - "Implemented Neural Radiance Fields (NeRF) to synthesize novel views of scenes from a sparse set of input images, leveraging differentiable volume rendering for photorealistic image generation."
+
+  - title: "Visual Slam and Object Recognition using Kinect v2 & ROS"
+    details: /projects/visual-slam/
+    image: /assets/img/perception.png
+    paper: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9666426
+    bullets:
+      - "Implemented RTAB map in gazebo simulator and tested the same using Kinect V2."
+      - "Employed the YOLO v3 framework for real-time object detection in tandem with map generation."
+
+  - title: "PixelFormer - Low-Latency Monocular Depth Estimation"
+    details: /projects/pixelformer/
+    image: https://raw.githubusercontent.com/Mihir-Deshmukh/PixelFormer_efficient_attention/main/comparison.png
+    code: https://github.com/Mihir-Deshmukh/PixelFormer_efficient_attention
+    report: https://github.com/Mihir-Deshmukh/PixelFormer_efficient_attention/blob/main/Towards%20Low-Latency%20Monocular%20Depth%20Estimation_Report.pdf
+    bullets:
+      - "Implemented efficient attention within the Skip Attention module to enhance the PixelFormer baseline model, resulting in a 1.24% improvement in RMSE performance."
+      - "Achieved 3.07% decrease in inference time by optimizing FLOPs despite transitioning from 7×7 local attention to global attention."
+
+  - title: "Franka Simulation"
+    details: /projects/franka-simulation/
+    image: https://raw.githubusercontent.com/Mihir-Deshmukh/Franka_simulation/main/data_gen.gif
+    code: https://github.com/Mihir-Deshmukh/Franka_simulation
+    bullets:
+      - "Utility for automatic simulation depth data generation for YCB dataset objects using ROS, Gazebo, and MoveIt."
+
+  - title: "AutoCalib"
+    details: /projects/autocalib/
+    image: https://raw.githubusercontent.com/Mihir-Deshmukh/AutoCalib/main/ReprojectionResults/0.png
+    code: https://github.com/Mihir-Deshmukh/AutoCalib
+    report: https://github.com/Mihir-Deshmukh/AutoCalib/blob/main/Report.pdf
+    bullets:
+      - "Implemented Zhang's camera calibration method, utilizing non-linear optimization for estimating intrinsic & distortion parameters."
+      - "Implemented distortion model including radial distortion, with parameters estimated through iterative optimization."
+
+  - title: "Binary Robotics - Project Intern"
+    details: /projects/binary-robotics/
+    placeholder: "Hardware"
+    bullets:
+      - "Calibrated cameras using OpenCV to enhance the auto-pick and place mechanism of a gantry system."
+      - "Designed an electronic architecture for a 5 axis Gantry system equipped with hybrid servos."
+
+  - title: "Metalimbs"
+    hidden: true
+    bullets:
+      - "Simulated an anthropomorphic robotic arm with six DOF using human foot movements, integrating leg position tracking via an IMU and flex sensor-actuated gripping."
+      - "Utilized MoveIt for inverse kinematics and trajectory planning."
+
+  - title: "Rubik's Cube Solver."
+    hidden: true
+    code: https://github.com/Mihir-Deshmukh/RUBIX_CUBE_SOLVER
+    bullets:
+      - "Designed an automated system to solve a Rubik's Cube, utilizing a camera for input and six stepper motors to actuate each face, powered by an STM32 microcontroller."
+      - "Developed and optimized a color detection and cube-solving algorithm using OpenCV, with a focus on contour analysis."

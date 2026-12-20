@@ -1,11 +1,19 @@
 main:
+  - title: "Simultaneous Estimation of Manipulation Skill and Hand Grasp Force from Forearm Ultrasound Images"
+    authors: K. Bimbraw, S. Nekkanti, D. B. Tiller II, <strong>M. Deshmukh</strong>, B. Çallı, R. D. Howe and H. K. Zhang
+    conference_short: arXiv
+    conference: arXiv preprint <strong>(arXiv:2502.00275)</strong>, 2025.
+    pdf: https://arxiv.org/pdf/2502.00275
+    page: https://arxiv.org/abs/2502.00275
+    notes:
+
   - title: "Leveraging Dexterous Picking Skills for Complex Multi-Object Scenes"
     authors: A. R. Dangle, <strong>M. P. Deshmukh</strong>, D. Boby and B. Calli
     conference_short: Humanoids
     conference: IEEE-RAS 23rd International Conference on Humanoid Robots <strong>(Humanoids)</strong>, 2024.
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10769789
     code: 
-    image: ./assets/img/DexterousPicking.png
+    image: /assets/img/DexterousPicking.png
     notes: 
 
 
@@ -16,7 +24,7 @@ main:
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10040180
     code: https://github.com/Mihir-Deshmukh/Robotic-Grasping
     # bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/Grasping.png
+    image: /assets/img/Grasping.png
     notes: 
 
   - title: "Visual SLAM Combined with Object Detection for Autonomous Indoor Navigation Using Kinect V2 and ROS"
@@ -28,4 +36,4 @@ main:
     # page: https://class-il.mpi-inf.mpg.de/mnemonics/
     # bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
     notes: 
-    image: ./assets/img/perception.png
+    image: /assets/img/perception.png
