@@ -11,7 +11,7 @@ hero_image: /assets/img/projects/sfm_ba.png
 - Enhanced scene depth and detail by integrating additional views through Perspective-n-Points (PnP), followed by Bundle Adjustment for optimal alignment and precision of 3D points.
 - Implemented Neural Radiance Fields (NeRF) to synthesize novel views of scenes from a sparse set of input images, leveraging differentiable volume rendering for photorealistic image generation.
 
-### Pipeline Overview (from GitHub)
+### Pipeline Overview
 - Feature matching and outlier rejection using RANSAC
 - Fundamental & Essential Matrix estimation
 - Camera pose estimation and cheirality check via triangulation

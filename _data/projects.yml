@@ -1,5 +1,5 @@
 featured:
-  - title: "Dexterous Picking Manipulation."
+  - title: "Dexterous Picking Manipulation"
     details: /projects/dexterous-picking/
     image: /assets/img/DexterousPicking.png
     paper: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10769789
@@ -9,13 +9,13 @@ featured:
       - "Working on identifying grasp candidates for diverse object interactions like sliding and pushing in vertical and horizontal orientations."
       - "Generated simulation data and subsequently concentrated on developing and training models using this data, focusing on transitioning them into real-world applications."
 
-  - title: "Deep Learning based Robotic Grasping of unknown objects."
+  - title: "Deep Learning based Robotic Grasping of Unknown Objects"
     details: /projects/robotic-grasping/
     image: /assets/img/Grasping.png
     code: https://github.com/Mihir-Deshmukh/Robotic-Grasping
     paper: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10040180
     bullets:
-      - "Developed a pipeline to optimally Grasp objects of variable shape, size, and orientation using vision capabilities."
+      - "Developed a pipeline to optimally grasp objects of variable shape, size, and orientation using vision capabilities."
       - "Applied VGG16 and ResNet50 architectures through Transfer Learning in PyTorch. Adapted this to a custom 3D-printed 5-DoF robotic arm with MoveIt and the KinectV2 depth camera."
 
   - title: "Deep and Classical Visual-Inertial Odometry (VIO)"
@@ -28,7 +28,7 @@ featured:
       - "Implemented tightly coupled stereo Visual-Inertial Odometry using MSCKF (0.0860 m RMSE ATE on EuRoC MH_01_easy)."
       - "Explored Deep VIO and Bi-LSTM inertial odometry on simulated quadcopter trajectories with L1 translation and geodesic quaternion losses."
 
-  - title: "Structure from motion(SfM) & NeRF"
+  - title: "Structure from Motion (SfM) & NeRF"
     details: /projects/sfm-nerf/
     image: /assets/img/projects/sfm_ba.png
     code: https://github.com/Mihir-Deshmukh/SfM_NeRF
@@ -38,7 +38,7 @@ featured:
       - "Enhanced scene depth and detail by integrating additional views through Perspective-n-Points (PnP), followed by Bundle Adjustment for optimal alignment and precision of 3D points."
       - "Implemented Neural Radiance Fields (NeRF) to synthesize novel views of scenes from a sparse set of input images, leveraging differentiable volume rendering for photorealistic image generation."
 
-  - title: "Visual Slam and Object Recognition using Kinect v2 & ROS"
+  - title: "Visual SLAM and Object Recognition using Kinect v2 & ROS"
     details: /projects/visual-slam/
     image: /assets/img/perception.png
     paper: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9666426
@@ -48,7 +48,7 @@ featured:
 
   - title: "PixelFormer - Low-Latency Monocular Depth Estimation"
     details: /projects/pixelformer/
-    image: https://raw.githubusercontent.com/Mihir-Deshmukh/PixelFormer_efficient_attention/main/comparison.png
+    image: /assets/img/projects/pixelformer_comparison.jpg
     code: https://github.com/Mihir-Deshmukh/PixelFormer_efficient_attention
     report: https://github.com/Mihir-Deshmukh/PixelFormer_efficient_attention/blob/main/Towards%20Low-Latency%20Monocular%20Depth%20Estimation_Report.pdf
     bullets:
@@ -57,14 +57,14 @@ featured:
 
   - title: "Franka Simulation"
     details: /projects/franka-simulation/
-    image: https://raw.githubusercontent.com/Mihir-Deshmukh/Franka_simulation/main/data_gen.gif
+    image: /assets/img/projects/franka_sim_thumb.jpg
     code: https://github.com/Mihir-Deshmukh/Franka_simulation
     bullets:
       - "Utility for automatic simulation depth data generation for YCB dataset objects using ROS, Gazebo, and MoveIt."
 
   - title: "AutoCalib"
     details: /projects/autocalib/
-    image: https://raw.githubusercontent.com/Mihir-Deshmukh/AutoCalib/main/ReprojectionResults/0.png
+    image: /assets/img/projects/autocalib_reprojection.jpg
     code: https://github.com/Mihir-Deshmukh/AutoCalib
     report: https://github.com/Mihir-Deshmukh/AutoCalib/blob/main/Report.pdf
     bullets:

@@ -7,7 +7,7 @@ paper: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10040180
 hero_image: /assets/img/Grasping.png
 ---
 
-- Developed a pipeline to optimally Grasp objects of variable shape, size, and orientation using vision capabilities.
+- Developed a pipeline to optimally grasp objects of variable shape, size, and orientation using vision capabilities.
 - Applied VGG16 and ResNet50 architectures through Transfer Learning in PyTorch. Adapted this to a custom 3D-printed 5-DoF robotic arm with MoveIt and the KinectV2 depth camera.
 
 ### Publication

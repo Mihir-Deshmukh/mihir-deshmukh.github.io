@@ -30,7 +30,7 @@ main:
   - title: "Visual SLAM Combined with Object Detection for Autonomous Indoor Navigation Using Kinect V2 and ROS"
     authors: M. Kulkarni, P. Junare, <strong>M. Deshmukh</strong> and P. P. Rege
     conference_short: ICCCA
-    conference: IEEE 6th International Conference on Computing,Communication and Automation <strong>(ICCCA)</strong>, 2021.
+    conference: IEEE 6th International Conference on Computing, Communication and Automation <strong>(ICCCA)</strong>, 2021.
     pdf: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9666426
     # code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
     # page: https://class-il.mpi-inf.mpg.de/mnemonics/

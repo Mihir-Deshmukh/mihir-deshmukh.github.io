@@ -40,7 +40,7 @@ permalink: /photos/
 
 <div id="lightbox" class="lightbox" hidden aria-hidden="true" role="dialog" aria-label="Photo preview">
   <button type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
-  <img id="lightbox-img" src="" alt="" />
+  <img id="lightbox-img" alt="" />
   <p id="lightbox-caption"></p>
 </div>
 
@@ -53,7 +53,7 @@ permalink: /photos/
     function closeBox() {
       box.hidden = true;
       box.setAttribute('aria-hidden', 'true');
-      img.src = '';
+      img.removeAttribute('src');
     }
     document.querySelectorAll('.photo-trigger').forEach(function(btn) {
       btn.addEventListener('click', function() {

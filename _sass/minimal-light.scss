@@ -111,6 +111,17 @@ img {
   max-width: 100%;
 }
 
+code {
+  font-family: "Ubuntu Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.87em;
+  color: var(--text-strong);
+  background-color: var(--surface-hover);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+  overflow-wrap: break-word;
+}
+
 /* Page shell */
 .wrapper {
   max-width: 1120px;
@@ -839,21 +850,59 @@ footer {
     width: auto;
     flex: none;
     position: static;
-    padding: 2.25rem 0 1rem;
+    padding: 1.65rem 0 0.85rem;
   }
 
   .avatar-img {
-    width: 104px;
-    height: 104px;
+    width: 92px;
+    height: 92px;
+  }
+
+  header h1 {
+    margin: 0.75rem 0 0.25rem;
+  }
+
+  .profile-meta {
+    margin-bottom: 0.85rem;
+  }
+
+  .social-icons a {
+    width: 2.35rem;
+    height: 2.35rem;
   }
 
   #top-bar {
-    padding: 0.9rem 0;
+    padding: 0.5rem 0;
     margin-bottom: 1.25rem;
+    gap: 8px;
+  }
+
+  #top-bar .nav-links {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    gap: 1.05rem;
+    min-width: 0;
+  }
+
+  #top-bar .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+
+  #top-bar a {
+    white-space: nowrap;
+    padding: 0.5rem 0;
   }
 
   #top-bar a.active::after {
-    bottom: -0.95rem;
+    bottom: 0;
+  }
+
+  #theme-toggle {
+    width: 2.25rem;
+    height: 2.25rem;
   }
 
   .info-grid,
@@ -867,6 +916,40 @@ footer {
 }
 
 @media print, screen and (max-width: 540px) {
+  .wrapper {
+    padding: 0 16px;
+  }
+
+  #top-bar .nav-links {
+    gap: 0.7rem;
+  }
+
+  #top-bar a {
+    font-size: 0.83rem;
+  }
+
+  .panel {
+    padding: 1rem;
+  }
+
+  .timeline {
+    padding-left: 1.15rem;
+  }
+
+  .timeline-item::before {
+    left: calc(-1.15rem - 4.5px);
+    top: 1.45rem;
+  }
+
+  .text-links {
+    gap: 0.5rem;
+  }
+
+  .text-links a {
+    font-size: 0.82rem;
+    padding: 0.35rem 0.7rem;
+  }
+
   .media-row {
     flex-direction: column;
     gap: 0.75rem;

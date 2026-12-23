@@ -4,7 +4,7 @@ title: AutoCalib
 permalink: /projects/autocalib/
 code: https://github.com/Mihir-Deshmukh/AutoCalib
 report: https://github.com/Mihir-Deshmukh/AutoCalib/blob/main/Report.pdf
-hero_image: https://raw.githubusercontent.com/Mihir-Deshmukh/AutoCalib/main/ReprojectionResults/0.png
+hero_image: /assets/img/projects/autocalib_reprojection.jpg
 ---
 
 - Implemented Zhang's camera calibration method, utilizing non-linear optimization for estimating intrinsic & distortion parameters.
